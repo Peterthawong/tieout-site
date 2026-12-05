@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TieOut: Bank statement PDF to Excel, with every balance checked</title>
+  <meta name="description" content="Convert UK bank statement PDFs into clean CSV or Excel files. TieOut checks every running balance so you know no transaction is missing. Free preview.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark">T</span>TieOut</a>
+    <nav class="top">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="keep" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">For UK bookkeepers &amp; sole traders</span>
+      <h1>Bank statement PDFs to Excel, with proof nothing is missing.</h1>
+      <p class="lede">TieOut turns PDF bank statements into clean CSV and Excel files, then checks every running balance against the statement. If a single transaction is dropped or misread, you'll know exactly which row.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#early-access">Get early access</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="fine">Free preview of your own statement before you pay. Files deleted within 24 hours.</p>
+    </div>
+
+    <div class="preview" aria-label="Example of a converted statement preview">
+      <div class="preview-head"><span>statement_nov_2026.pdf</span><span>3 pages</span></div>
+      <div class="check-banner">✓ Balance check passed: 142 transactions, all balances tie out</div>
+      <table>
+        <thead><tr><th>Date</th><th>Description</th><th class="num">Amount</th><th class="num">Balance</th></tr></thead>
+        <tbody>
+          <tr><td>03/11/2026</td><td>ACME DESIGN LTD INV 1043</td><td class="num">1,250.00</td><td class="num">3,700.18</td></tr>
+          <tr><td>04/11/2026</td><td>OCTOPUS ENERGY</td><td class="num">-85.20</td><td class="num">3,614.98</td></tr>
+          <tr><td>04/11/2026</td><td>TFL TRAVEL CH</td><td class="num">-12.80</td><td class="num">3,602.18</td></tr>
+          <tr><td>06/11/2026</td><td>XERO UK LTD</td><td class="num">-33.00</td><td class="num">3,569.18</td></tr>
+          <tr class="locked"><td>07/11/2026</td><td>HMRC SELF ASSESSMENT</td><td class="num">-640.00</td><td class="num">2,929.18</td></tr>
+          <tr class="locked"><td>09/11/2026</td><td>STRIPE PAYOUT</td><td class="num">412.55</td><td class="num">3,341.73</td></tr>
+        </tbody>
+      </table>
+      <div class="preview-foot">Unlock all 142 rows as CSV or Excel</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="section-lede">No account, no install, no bank login. Just the PDF you already have.</p>
+    <div class="grid-3">
+      <div class="card"><div class="step-num">1</div><h3>Upload a PDF statement</h3><p>Drop in the statement your client emailed you, or one you downloaded from online banking.</p></div>
+      <div class="card"><div class="step-num">2</div><h3>Check the free preview</h3><p>See the first rows of your own data and the balance check result before paying anything.</p></div>
+      <div class="card"><div class="step-num">3</div><h3>Download CSV or Excel</h3><p>Columns for date, description, money in, money out and balance, ready to import into Xero, QuickBooks or a spreadsheet.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap proof">
+    <div>
+      <h2>Why the balance check matters</h2>
+      <p class="section-lede">Most converters give you a spreadsheet and hope for the best. A single dropped row means a reconciliation that won't balance, usually discovered the night before a deadline.</p>
+      <p class="section-lede">TieOut recalculates the running balance after every transaction and compares it with every balance printed on the statement, plus the opening and closing balance. If anything is off, the report names the row and the page.</p>
+    </div>
+    <div class="equation" aria-label="Balance check example">
+      Opening balance&nbsp;&nbsp;&nbsp;&nbsp;2,450.18<br>
+      + Money in&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32,231.27<br>
+      − Money out&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;22,256.02<br>
+      = Closing&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12,425.43 <span class="ok">✓ ties out</span><br>
+      <br>
+      Row 18, page 1: gap −440.79 <span class="bad">✗ flagged</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Your clients' data, handled carefully</h2>
+    <p class="section-lede">Bank statements are sensitive. TieOut is built to hold them for as little time as possible.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Deleted within 24 hours</h3><p>Uploaded PDFs and converted files are automatically deleted within 24 hours of upload.</p></div>
+      <div class="card"><h3>No bank login needed</h3><p>We never ask for online banking credentials. You only upload a statement you already have.</p></div>
+      <div class="card"><h3>Encrypted in transit</h3><p>Files travel over HTTPS. Payments are handled by Stripe; we never see or store card details.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Simple pricing</h2>
+    <p class="section-lede">Prices in GBP. Preview is always free: you only pay to download.</p>
+    <div class="pricing">
+      <div class="card price-card">
+        <h3>Deadline Pack</h3>
+        <div class="price">£15 <small>one-off</small></div>
+        <ul>
+          <li>Up to 10 statements</li>
+          <li>Use within 30 days</li>
+          <li>CSV and Excel downloads</li>
+          <li>No subscription</li>
+        </ul>
+        <a class="btn btn-ghost" href="#early-access">Get early access</a>
+      </div>
+      <div class="card price-card featured">
+        <span class="badge">For bookkeepers</span>
+        <h3>Monthly</h3>
+        <div class="price">£19 <small>/ month</small></div>
+        <ul>
+          <li>Up to 40 statements a month</li>
+          <li>CSV and Excel downloads</li>
+          <li>Priority fixes for new bank layouts</li>
+          <li>Cancel any time</li>
+        </ul>
+        <a class="btn btn-primary" href="#early-access">Get early access</a>
+      </div>
+    </div>
+    <p class="fine">If a statement fails the balance check and we can't fix it, we'll refund you. See our <a href="refund.html">refund policy</a>.</p>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Which banks does TieOut support?</summary><p>TieOut is built for UK statement layouts and reads the column structure of each statement, so it is not limited to a fixed list of banks. If your bank's layout doesn't convert cleanly, email us a sample and we aim to support it within 24 hours.</p></details>
+    <details><summary>What happens if the balance check fails?</summary><p>You'll see which row and page the problem is on before you pay, so you never pay for a file you can't trust. If you've already paid and we can't fix it, we refund you.</p></details>
+    <details><summary>Does it work with scanned statements?</summary><p>Text-based PDFs (downloaded from online banking) are fully supported. Scanned or photographed statements are in beta.</p></details>
+    <details><summary>Can I import the file into Xero or QuickBooks?</summary><p>Yes. The CSV has separate date, description, amount and balance columns that you can map in Xero's or QuickBooks' bank statement import.</p></details>
+    <details><summary>Is my data used to train AI?</summary><p>No. Files are processed only to produce your conversion and are deleted within 24 hours. See our <a href="privacy.html">privacy policy</a> for details.</p></details>
+  </div>
+</section>
+
+<section id="early-access">
+  <div class="wrap">
+    <h2>Early access</h2>
+    <p class="section-lede">TieOut opens to the public in mid-December 2026, in time for the 31 January 2027 Self Assessment deadline. Email us to be among the first users and get your first statement converted free.</p>
+    <a class="btn btn-primary" href="mailto:tieout.support@gmail.com?subject=TieOut%20early%20access">Email for early access</a>
+  </div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="section-lede">Questions, a bank layout that doesn't work, or a refund request: email <a href="mailto:tieout.support@gmail.com">tieout.support@gmail.com</a>. We reply within one business day.</p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div>© 2026 TieOut. Operated by [YOUR FULL NAME], Chiang Mai, Thailand.</div>
+    <div><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="#contact">Contact</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
